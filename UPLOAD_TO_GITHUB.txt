@@ -1,0 +1,30 @@
+OHGS WEBSITE — SIMPLE GITHUB UPLOAD
+
+This package is ready to upload directly to the ROOT of your GitHub repository.
+
+1. Extract OHGS_GITHUB_UPLOAD_READY.zip on your phone or computer.
+2. In the GitHub repository, choose Add file > Upload files.
+3. GitHub accepts up to 100 files in one browser upload, so upload in two batches:
+   - Batch 1: all root files plus the api folder. Do not include the media folder yet.
+   - Batch 2: upload the complete media folder.
+4. Do not upload the ZIP itself or the outer extracted folder.
+5. Check that index.html is visible at the repository root, beside products.html.
+6. Commit the files with a message such as: Deploy OHGS v26.
+
+IMPORTANT CHECKS AFTER DEPLOYMENT:
+- Open /version-check.txt on the deployed domain. It must say v26-concise-video-design-qa.
+- Change the language to Kiswahili and confirm the page content and browser-tab title both change.
+- Switch between light and dark mode and confirm headings, paragraphs and buttons remain easy to read, especially the Home construction campaign.
+- The Home video area must use compact labels, two clear action buttons and six videos: three in the first customer section and three more below.
+- Gallery must contain all nine videos with short, easy-to-scan captions.
+If these checks fail, Vercel is connected to the wrong repository, branch, or root directory.
+This package includes a safe static build command and a fixed dist output, so Vercel publishes this exact concise-video release instead of an older build.
+
+The only source folders are:
+- media — page photos, all nine videos, posters, and share images
+- api — the optional contact-email function
+
+Important: the logo and the photo at the top of every customer page are also embedded
+inside each HTML file. They remain visible even if GitHub takes time to serve media.
+
+Never upload a real SMTP password to GitHub. Add SMTP_PASS only in Vercel Environment Variables.
